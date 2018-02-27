@@ -21,7 +21,7 @@ The **business tier** consists of components that provide the business logic for
 **Business Tier Technologies**
 * Enterprise JavaBeans (EJB)
 * JAX-RS RESTful web services
-* Java Persistence API entities (JPI)
+* Java Persistence API entities (JPA)
 
 # Data Tier (Enterprise Information System Tier)
 The enterprise information systems (EIS) tier consists of database servers, enterprise resource planning systems, and other legacy data sources, like mainframes. These resources typically are located on a separate machine from the Java EE server, and are accessed by components on the business tier.
