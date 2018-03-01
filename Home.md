@@ -31,3 +31,14 @@ The enterprise information systems (EIS) tier consists of database servers, ente
 * Java Persistence API (JPA)
 * Java EE Connector Architecture (JCA)
 * Java Transaction API (JTA)
+
+# Error PersistenceProvider not found (EclipseLink)
+Wildfly hasn't provided eclipseLink implementation yet. To fix:
+1. Download eclipselink.jar (or copy from your maven repo) [Link to download](http://www.java2s.com/Code/Jar/e/Downloadeclipselink202jar.htm)
+2. Copy eclipselin.jar to `/usr/local/opt/wildfly-as/libexec/modules/system/layers/base/org/eclipse/persistence/main`
+3. Edit module.xml (same path). Add section  
+```
+<resource-root path="eclipselink.jar">
+  <filter><exclude path="javax/**" /></filter>
+</resource-root>
+```
