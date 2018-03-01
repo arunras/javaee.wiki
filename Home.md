@@ -42,3 +42,5 @@ Wildfly hasn't provided eclipseLink implementation yet. To fix:
   <filter><exclude path="javax/**" /></filter>
 </resource-root>
 ```
+For more detail:
+[LINK](https://stackoverflow.com/questions/37068407/how-to-configure-wildfly-9-0-2-to-use-eclipselink-under-netbeans-8-1)
