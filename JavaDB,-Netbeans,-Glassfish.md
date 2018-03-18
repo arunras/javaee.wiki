@@ -10,3 +10,7 @@
 2. Right-click the Java DB node and choose `Create Database` to open the Create Java DB Database dialog.
 3. Type `BoxDB` for the Database Name.
 4. Type `root` for the User Name and Password. Click OK.
+
+### Connecting to the Database
+1. Right-click the `BoxDB` database connection node (jdbc:derby://localhost:1527/BoxDB [root on ROOT]) and choose Connect.
+2. Create a convenient display name for the database by right-clicking the database connection node (jdbc:derby://localhost:1527/BoxDB [root on ROOT]) and choosing Rename. Type Contact BoxDB in the text field and click OK.
