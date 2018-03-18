@@ -1,4 +1,4 @@
-# Java DB
+# Java DB [document](https://netbeans.org/kb/docs/ide/java-db.html#starting)
 ### Registering the Database in NetBeans IDE
 1. In the Services window, right-click the Java DB Database node and choose `Properties` to open the Java DB Settings dialog box.
 2. For the `Java DB Installation` text field, enter the path to the Java DB root directory (javadb) that you specified in the previous step.
