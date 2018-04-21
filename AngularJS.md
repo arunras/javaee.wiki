@@ -7,3 +7,7 @@ $ brew install node
 ```
 $ npm install -g @angular/cli
 ```
+### 3. Create New Project
+```
+$ ng new my-dream-app
+```
