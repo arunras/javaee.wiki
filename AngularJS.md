@@ -11,3 +11,7 @@ $ npm install -g @angular/cli
 ```
 $ ng new my-dream-app
 ```
+### 4. Run the App
+```
+$ ng serve
+```
