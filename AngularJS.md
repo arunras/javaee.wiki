@@ -3,3 +3,7 @@
 ```
 $ brew install node
 ```
+### 2. Install Angular CLI
+```
+$ npm install -g @angular/cli
+```
