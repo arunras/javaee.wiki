@@ -15,3 +15,9 @@ $ ng new my-dream-app
 ```
 $ ng serve
 ```
+
+# Generation
+### 1. Generate Service Template
+```
+$ ng g s ServiceName
+```
